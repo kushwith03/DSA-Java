@@ -1,6 +1,6 @@
 package BinarySearch;
 
-public class SearchInRoated {
+public class SearchInRotated {
     public static void search() {
         int[] nums = {4, 5, 6, 7, 0, 1, 2};
         int target = 0;

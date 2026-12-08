@@ -2,7 +2,7 @@ package BinarySearch;
 
 import java.util.Arrays;
 
-public class AgressiveCows {
+public class AggressiveCows {
     public static void maxDistance() {
         int[] position = {1, 2, 3, 4, 7};
         int m = 3;

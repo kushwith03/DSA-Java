@@ -1,6 +1,6 @@
 package DivideAndConquer;
 
-public class SearchInRoatedArray {
+public class SearchInRotatedArray {
     public static int search(int[] array, int low, int high, int target) {
         if (low > high) {
             return -1;

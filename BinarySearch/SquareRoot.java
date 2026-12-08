@@ -1,6 +1,6 @@
 package BinarySearch;
 
-public class SqareRoot {
+public class SquareRoot {
     public static void find() {
         int n = 27;
         int low = 0;

@@ -1,14 +1,14 @@
 # 📚 DSA-Java
 
 Welcome to my **Java Data Structures & Algorithms (DSA)** repository!  
-This is a curated collection of DSA problems I’ve solved while preparing for **internship placements** and **coding interviews**.
+This is a curated collection of **193 Java implementations** across 14 core topics, built while preparing for **Software Engineering interviews** and strengthening algorithmic problem-solving.
 
 ---
 
 ## 📌 About Me
 
-I'm **R Khushwith Kumar**, a 4th-year Computer Science student (Data Science specialization) based in Bangalore.  
-I’m passionate about solving real-world problems using Java and sharpening my coding skills through consistent practice.
+I'm **R Khushwith Kumar**, a **Software Engineer at Standard Chartered** and **B.E. Computer Science & Engineering (Data Science)** graduate from RNSIT, Bengaluru.  
+I enjoy building reliable backend systems in Java and sharpening my problem-solving skills through consistent DSA practice.
 
 ---
 
@@ -19,22 +19,15 @@ All solutions are written in a clean, readable format and organized by topic lik
 
 ### 🗂️ Folder Structure
 
-The repo is structured cleanly into topic-wise folders:
-
-- 📁 `Arrays/`
-- 📁 `Backtracking/`
-- 📁 `BinarySearch/`
-- 📁 `BinaryTrees/`
-- 📁 `BitManipulation/`
-- 📁 `DivideAndConquer/`
-- 📁 `DoublyLinkedList/`
-- 📁 `Hashing/`
-- 📁 `Heaps/`
-- 📁 `LinkedList/`
-- 📁 `Queue/`
-- 📁 `Recursion/`
-- 📁 `Stack/`
-- 📁 `Strings/`
+| Topic | Files | Topic | Files |
+|---|---|---|---|
+| 📁 `Arrays/` | 32 | 📁 `BitManipulation/` | 11 |
+| 📁 `BinaryTrees/` | 30 | 📁 `Heaps/` | 9 |
+| 📁 `BinarySearch/` | 22 | 📁 `Stack/` | 9 |
+| 📁 `Recursion/` | 18 | 📁 `Hashing/` | 7 |
+| 📁 `LinkedList/` | 15 | 📁 `Queue/` | 6 |
+| 📁 `Backtracking/` | 13 | 📁 `DoublyLinkedList/` | 5 |
+| 📁 `Strings/` | 12 | 📁 `DivideAndConquer/` | 4 |
 
 Each file is:
 - ✅ Neatly named after the problem
@@ -72,9 +65,9 @@ Each file is:
 
 ## 📈 Current Progress
 
-- ✅ 200+ DSA problems solved
-- 🧠 Focus: Arrays, Binary Search, Strings, Recursion, Linked List
-- 📅 Updated regularly as I revise & solve more!
+- ✅ **277+ LeetCode problems solved** (**193 Java solutions** in this repo)
+- 🧠 Focus: Arrays, Binary Trees, Binary Search, Recursion, Linked Lists, Backtracking, Strings
+- 📅 Maintained as a structured reference for interview revision & practice
 
 ---
 
