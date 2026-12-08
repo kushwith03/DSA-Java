@@ -22,7 +22,7 @@ All solutions are written in a clean, readable format and organized by topic lik
 | Topic | Files | Topic | Files |
 |---|---|---|---|
 | 📁 `Arrays/` | 75 | 📁 `DynamicProgramming/` | 12 |
-| 📁 `BinaryTrees/` | 37 | 📁 `Stack/` | 11 |
+| 📁 `BinaryTrees/` | 37 | 📁 `Stack/` | 10 |
 | 📁 `BinarySearch/` | 25 | 📁 `Heaps/` | 9 |
 | 📁 `Strings/` | 23 | 📁 `Graphs/` | 8 |
 | 📁 `LinkedList/` | 19 | 📁 `Greedy/` | 8 |
@@ -30,7 +30,6 @@ All solutions are written in a clean, readable format and organized by topic lik
 | 📁 `Recursion/` | 18 | 📁 `Queue/` | 6 |
 | 📁 `BitManipulation/` | 16 | 📁 `DoublyLinkedList/` | 5 |
 | 📁 `Backtracking/` | 13 | 📁 `DivideAndConquer/` | 4 |
-| 📁 `DynamicProgramming/` | 12 | 📁 `Stack/` | 10 |
 
 Each file is:
 - ✅ Neatly named after the problem
