@@ -1,5 +1,6 @@
 package Arrays;
 
+// Implements classic sorting algorithms including bubble, selection, insertion, counting, and merge sort.
 public class SortingTechniques {
     public static void bubbleSort(int[] array) {
         for (int i = 0; i < array.length; i++) {

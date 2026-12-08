@@ -1,5 +1,6 @@
 package Recursion;
 
+// Computes the factorial of N recursively.
 public class Factorial {
     public static int find(int n) {
         if (n == 0) {

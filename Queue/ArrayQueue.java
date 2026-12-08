@@ -1,5 +1,6 @@
 package Queue;
 
+// Custom fixed-size array-backed queue implementation.
 public class ArrayQueue {
     public static class MyQueue {
         static int[] array;

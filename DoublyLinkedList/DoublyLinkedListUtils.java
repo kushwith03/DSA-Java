@@ -1,5 +1,6 @@
 package DoublyLinkedList;
 
+// Custom doubly linked list implementation supporting head/tail insertions and deletions.
 public class DoublyLinkedListUtils {
     public static class Node {
         int data;

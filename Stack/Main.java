@@ -2,6 +2,7 @@ package Stack;
 
 import java.util.Stack;
 
+// Driver entry point for running and testing stack implementations.
 public class Main {
     public static void main(String[] args) {
         Stack<Integer> stack = new Stack<>();

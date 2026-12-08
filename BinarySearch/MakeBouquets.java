@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #1482: Minimum Number of Days to Make m Bouquets (Medium)
 public class MakeBouquets {
     public static void minDays() {
         int[] bloomDay = {7, 7, 7, 7, 12, 7, 7};

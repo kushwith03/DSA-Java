@@ -1,5 +1,6 @@
 package Strings;
 
+// LeetCode #647: Palindromic Substrings (Medium)
 public class CountPalindromicSubstrings {
     public static int countSubstrings(String s) {
         int count = 0;

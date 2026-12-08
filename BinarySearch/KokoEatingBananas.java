@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #875: Koko Eating Bananas (Medium)
 public class KokoEatingBananas {
     public static void findMinEatingSpeed() {
         int[] piles = {3, 6, 7, 11};

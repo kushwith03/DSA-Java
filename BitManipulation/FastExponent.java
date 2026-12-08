@@ -1,5 +1,6 @@
 package BitManipulation;
 
+// Computes integer exponentiation in O(log n) time using binary exponentiation.
 public class FastExponent {
     public static void find() {
         int n = 5;

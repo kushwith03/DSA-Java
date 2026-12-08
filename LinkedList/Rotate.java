@@ -1,5 +1,6 @@
 package LinkedList;
 
+// LeetCode #61: Rotate List (Medium)
 public class Rotate {
     public static void rotateRight(LinkedListUtils.Node head) {
         int k = 2;

@@ -1,5 +1,6 @@
 package Recursion;
 
+// LeetCode #2169: Count Operations to Obtain Zero (Easy)
 public class OperationsToObtainZero {
     public static int countOperations(int num1, int num2) {
         if (num1 == 0 || num2 == 0) {

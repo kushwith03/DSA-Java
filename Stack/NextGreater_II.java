@@ -4,6 +4,7 @@ import Arrays.ArraysUtils;
 
 import java.util.Stack;
 
+// LeetCode #503: Next Greater Element II (Medium)
 public class NextGreater_II {
     public static void nextGreaterElements() {
         int[] nums = {1, 2, 3, 4, 3};

@@ -1,5 +1,6 @@
 package Arrays;
 
+// Finds the second largest distinct element in an integer array.
 public class SecondLargest {
     public static void secLarge() {
         int[] array={1,2,4,7,5};

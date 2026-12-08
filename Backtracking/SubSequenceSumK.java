@@ -2,6 +2,7 @@ package Backtracking;
 
 import java.util.ArrayList;
 
+// Finds subsequences of an array whose elements sum to K using backtracking.
 public class SubSequenceSumK {
     public static void sumK(ArrayList<Integer> list, int[] array, int curSum, int i, int target) {
         if (i == array.length) {

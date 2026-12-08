@@ -1,5 +1,6 @@
 package Recursion;
 
+// Counts the ways to tile a 2xN board using 2x1 tiles recursively.
 public class Tiling {
     public static int ways(int n) {
         if (n == 0 || n == 1) {

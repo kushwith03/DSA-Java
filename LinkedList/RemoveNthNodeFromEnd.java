@@ -1,5 +1,6 @@
 package LinkedList;
 
+// LeetCode #19: Remove Nth Node From End of List (Medium)
 public class RemoveNthNodeFromEnd {
     public static LinkedListUtils.Node removeNthFromEnd(LinkedListUtils.Node head, int n) {
         int size = 0;

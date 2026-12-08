@@ -1,5 +1,6 @@
 package Queue;
 
+// Custom singly linked list-backed queue implementation.
 public class LinkedListQueue {
     public static class Node {
         int data;

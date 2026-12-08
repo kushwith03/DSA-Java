@@ -1,5 +1,6 @@
 package Arrays;
 
+// Checks whether a given integer array is sorted in non-decreasing order.
 public class IsSorted {
     public static void check() {
         int[] array = {1, 2, 3, 4, 5};

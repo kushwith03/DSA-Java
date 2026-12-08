@@ -2,6 +2,7 @@ package LinkedList;
 
 import java.util.HashMap;
 
+// LeetCode #160: Intersection of Two Linked Lists (Easy)
 public class Intersection {
     public static LinkedListUtils.Node getIntersectionNode(LinkedListUtils.Node headA, LinkedListUtils.Node headB) {
         HashMap<LinkedListUtils.Node, Integer> map = new HashMap<>();

@@ -1,5 +1,6 @@
 package BinaryTrees;
 
+// Computes the total sum of all node values in a binary tree recursively.
 public class SumOfNodes {
     public static int sumOfNodes(TreeUtils.TreeNode root) {
         if (root == null) {

@@ -5,6 +5,7 @@ import Arrays.ArraysUtils;
 import java.util.ArrayList;
 import java.util.Stack;
 
+// LeetCode #496: Next Greater Element I (Easy)
 public class NextGreater_I {
     public static void find() {
         int[] array = {4, 12, 5, 3, 1, 2, 5, 3, 1, 2, 4, 6};

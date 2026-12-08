@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #540: Single Element in a Sorted Array (Medium)
 public class SingleElement {
     public static void singleNonDuplicate() {
         int[] nums = {1, 1, 2, 2, 3, 3, 4, 5, 5, 6, 6};

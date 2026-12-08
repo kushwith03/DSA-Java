@@ -1,5 +1,6 @@
 package Arrays;
 
+// Utility methods for printing, swapping, and reversing 1D and 2D arrays.
 public class ArraysUtils {
     public static void printArray(int[] array) {
         for (int i = 0; i < array.length; i++) {

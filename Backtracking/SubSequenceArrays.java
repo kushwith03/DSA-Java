@@ -2,6 +2,7 @@ package Backtracking;
 
 import java.util.ArrayList;
 
+// Generates all subsequences of an array using take/not-take recursion.
 public class SubSequenceArrays {
     public static void subSquence(ArrayList<Integer> list, int[] array, int i) {
         if (i == array.length) {

@@ -1,5 +1,6 @@
 package Stack;
 
+// Custom stack implementation backed by a singly linked list.
 public class LinkedListStack {
     public static class Node {
         int data;

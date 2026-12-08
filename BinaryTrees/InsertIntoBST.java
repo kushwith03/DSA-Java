@@ -1,5 +1,6 @@
 package BinaryTrees;
 
+// LeetCode #701: Insert into a Binary Search Tree (Medium)
 public class InsertIntoBST {
     public static TreeUtils.TreeNode insertIntoBST(TreeUtils.TreeNode root, int val) {
 //        if (root == null) {

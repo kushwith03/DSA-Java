@@ -2,6 +2,7 @@ package Stack;
 
 import java.util.ArrayList;
 
+// Custom stack implementation backed by an ArrayList.
 public class ArrayListStack {
     public static class MyStack {
         static ArrayList<Integer> list = new ArrayList<>();

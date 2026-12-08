@@ -2,6 +2,7 @@ package Hashing;
 
 import java.util.HashMap;
 
+// Counts subarrays with sum 0 or sum K using prefix sums and a HashMap.
 public class SubArraySum {
     public static int subArraySumZero(int[] nums) {
         HashMap<Integer, Integer> map = new HashMap<>();

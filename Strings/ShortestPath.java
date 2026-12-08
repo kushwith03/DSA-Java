@@ -1,5 +1,6 @@
 package Strings;
 
+// Computes the shortest Euclidean distance from origin given N/S/E/W direction steps.
 public class ShortestPath {
     public static void find() {
         String path = "WNEENESENNN";

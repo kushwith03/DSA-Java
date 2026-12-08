@@ -1,5 +1,6 @@
 package Arrays;
 
+// LeetCode #704: Binary Search (Easy)
 public class BinarySearch {
     public static void search() {
         int[] array = {1, 2, 3, 4, 5, 6, 7};

@@ -1,5 +1,6 @@
 package Backtracking;
 
+// LeetCode #52: N-Queens II (Hard)
 public class NQueens_II {
     public static int nQueens(int[][] board, int row) {
         if (row == board.length) {

@@ -2,6 +2,7 @@ package Arrays;
 
 import java.util.HashMap;
 
+// LeetCode #169: Majority Element (Easy)
 public class MajorityElement {
     public static void bruteForce() {
         int[] nums = {1, 2, 3, 4, 2, 2, 2};

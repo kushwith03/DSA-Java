@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #1011: Capacity To Ship Packages Within D Days (Medium)
 public class ShipCapacity {
     public static int shipWithinDays() {
         int[] weights = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};

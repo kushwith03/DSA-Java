@@ -1,5 +1,6 @@
 package BitManipulation;
 
+// Swaps two integers in place using bitwise XOR without a temporary variable.
 public class Swap {
     public static void swap() {
         int a = 10;

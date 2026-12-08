@@ -2,6 +2,7 @@ package Arrays;
 
 import java.util.HashMap;
 
+// LeetCode #560: Subarray Sum Equals K (Medium)
 public class SubArraySumK {
     public static void bruteForce() {
         int[] nums = {1, 2, 3, -3, 1, 1, 1, 4, 2, -3};

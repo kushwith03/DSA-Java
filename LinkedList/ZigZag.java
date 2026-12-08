@@ -1,5 +1,6 @@
 package LinkedList;
 
+// Reorders a linked list into zig-zag (folded) order in place.
 public class ZigZag {
     public static void ZigZagReorder(LinkedListUtils.Node head) {
         System.out.println("Original linked list");

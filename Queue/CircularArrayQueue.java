@@ -1,5 +1,6 @@
 package Queue;
 
+// Custom circular array-backed queue implementation with O(1) enqueue and dequeue.
 public class CircularArrayQueue {
     public static class MyQueue {
         static int[] array;

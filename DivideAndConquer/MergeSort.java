@@ -1,5 +1,6 @@
 package DivideAndConquer;
 
+// Implements recursive Merge Sort for integer arrays and String arrays.
 public class MergeSort {
     public static void mergeSort(int[] array, int low, int high) {
         if (low >= high) {

@@ -1,5 +1,6 @@
 package Recursion;
 
+// Prints numbers from 1 to N in increasing and decreasing order using recursion.
 public class PrintNumber {
     public static void printDecreasing(int n) {
         if (n == 0) {

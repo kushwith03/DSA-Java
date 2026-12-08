@@ -2,6 +2,7 @@ package Stack;
 
 import java.util.Stack;
 
+// Reverses a stack in place using recursion.
 public class ReverseStack {
     public static void reverse(Stack<Integer> stack) {
         if (stack.isEmpty()) {

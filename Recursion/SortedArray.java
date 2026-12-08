@@ -1,5 +1,6 @@
 package Recursion;
 
+// Checks whether an array is sorted using recursion.
 public class SortedArray {
     public static boolean isSorted(int[] array, int i) {
         if (i == array.length - 1) {

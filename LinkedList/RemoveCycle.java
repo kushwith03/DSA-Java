@@ -1,5 +1,6 @@
 package LinkedList;
 
+// Detects and removes a cycle in a singly linked list using Floyd's slow/fast pointers.
 public class RemoveCycle {
     public static void remove(LinkedListUtils.Node head) {
         if (head == null || head.next == null) {

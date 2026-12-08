@@ -1,5 +1,6 @@
 package Hashing;
 
+// LeetCode #169: Majority Element (Easy)
 public class MajorityElement {
     public static int majorityElement(int[] nums) {
         HashingUtils<Integer, Integer> map = new HashingUtils<>();

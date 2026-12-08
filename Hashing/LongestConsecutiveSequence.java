@@ -2,6 +2,7 @@ package Hashing;
 
 import java.util.HashSet;
 
+// LeetCode #128: Longest Consecutive Sequence (Medium)
 public class LongestConsecutiveSequence {
     public int find(int[] array) {
         HashSet<Integer> set = new HashSet<>();

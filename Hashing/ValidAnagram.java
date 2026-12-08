@@ -2,6 +2,7 @@ package Hashing;
 
 import java.util.HashMap;
 
+// LeetCode #242: Valid Anagram (Easy)
 public class ValidAnagram {
     public static boolean isAnagram(String s, String t) {
         if (s.length() != t.length()) {

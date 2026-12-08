@@ -1,5 +1,6 @@
 package Recursion;
 
+// LeetCode #50: Pow(x, n) (Medium)
 public class Power {
     public static int find(int n, int m) {
         if (m == 0) {

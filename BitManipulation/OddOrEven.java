@@ -1,5 +1,6 @@
 package BitManipulation;
 
+// Determines whether an integer is odd or even using bitwise AND.
 public class OddOrEven {
     public static void check() {
         int n = 5;

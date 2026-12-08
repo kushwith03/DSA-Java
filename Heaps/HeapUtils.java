@@ -2,6 +2,7 @@ package Heaps;
 
 import java.util.ArrayList;
 
+// Custom min-heap implementation backed by an ArrayList supporting add, peek, and remove.
 public class HeapUtils {
     public static class MyHeap {
         ArrayList<Integer> arr = new ArrayList<>();

@@ -2,6 +2,7 @@ package LinkedList;
 
 import java.util.LinkedList;
 
+// Custom singly linked list implementation with head/tail insertion, deletion, and traversal utilities.
 public class LinkedListUtils {
     public static class Node {
         int data;

@@ -1,5 +1,6 @@
 package LinkedList;
 
+// LeetCode #2095: Delete the Middle Node of a Linked List (Medium)
 public class DeleteMiddle {
     public static LinkedListUtils.Node deleteMiddle(LinkedListUtils.Node head) {
         if (head == null || head.next == null) {

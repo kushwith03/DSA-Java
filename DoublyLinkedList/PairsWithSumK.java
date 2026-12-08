@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
+// Finds all pairs in a sorted doubly linked list that sum to a target value K.
 public class PairsWithSumK {
     public static void pairs(DoublyLinkedListUtils.Node head, int k) {
         DoublyLinkedListUtils.Node temp1 = head;

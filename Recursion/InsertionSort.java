@@ -2,6 +2,7 @@ package Recursion;
 
 import Arrays.ArraysUtils;
 
+// Implements Insertion Sort recursively.
 public class InsertionSort {
     public static void insertionSortReccursive(int[] array, int i) {
         if (i == array.length) {

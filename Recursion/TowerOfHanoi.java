@@ -1,5 +1,6 @@
 package Recursion;
 
+// Solves the classic Tower of Hanoi puzzle recursively.
 public class TowerOfHanoi {
     public static void solve(int n, char s, char h, char d) {
         if (n == 1) {

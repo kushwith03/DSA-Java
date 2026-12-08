@@ -3,6 +3,7 @@ package BinaryTrees;
 import java.util.LinkedList;
 import java.util.Queue;
 
+// LeetCode #101: Symmetric Tree (Easy)
 public class SymmetricTree {
     public boolean isSymmetric(TreeUtils.TreeNode root) {
         if (root == null) {

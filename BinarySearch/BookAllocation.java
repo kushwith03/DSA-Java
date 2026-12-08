@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// Allocates books to students to minimize the maximum pages assigned using binary search on the answer.
 public class BookAllocation {
     public static void findPages() {
         int[] nums = {7, 2, 5, 10, 8};

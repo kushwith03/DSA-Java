@@ -1,5 +1,6 @@
 package Recursion;
 
+// Counts the number of ways N friends can remain single or pair up using recursion.
 public class FriendsParing {
     public static int find(int n) {
         if (n < 3) {

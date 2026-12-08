@@ -3,6 +3,7 @@ package Hashing;
 import java.util.ArrayList;
 import java.util.LinkedList;
 
+// Custom HashMap implementation from scratch using separate chaining with linked lists and dynamic rehashing.
 public class HashingUtils<K, V> {
     public class Node {
         K key;

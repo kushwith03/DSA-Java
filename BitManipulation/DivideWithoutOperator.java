@@ -1,6 +1,7 @@
 package BitManipulation;
 
 
+// Divides two integers using bit shifting without the division operator.
 public class DivideWithoutOperator {
     public static void find() {
         int a = 37;

@@ -1,5 +1,6 @@
 package Backtracking;
 
+// Generates all permutations of a string using recursion and backtracking.
 public class Permutation {
     public static void findPermutation(String str, String ans) {
         if (str.length() == 0) {

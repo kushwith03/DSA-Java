@@ -2,6 +2,7 @@ package DivideAndConquer;
 
 import Arrays.ArraysUtils;
 
+// Implements in-place recursive Quick Sort with Lomuto-style partitioning.
 public class QuickSort {
     public static void quickSort(int[] array, int low, int high) {
         if (low >= high) {

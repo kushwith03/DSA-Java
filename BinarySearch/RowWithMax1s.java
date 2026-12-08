@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// Finds the row with the maximum number of 1s in a row-sorted binary matrix using binary search.
 public class RowWithMax1s {
     public static void find() {
         int[][] matrix = {{1, 1, 1}, {0, 0, 1}, {0, 0, 0}};

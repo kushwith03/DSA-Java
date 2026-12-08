@@ -1,5 +1,6 @@
 package Arrays;
 
+// Prints all unique index pairs in an integer array.
 public class Pairs {
     public static void printPairs() {
         int[] array={1,2,3,4,5,6};

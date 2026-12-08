@@ -1,5 +1,6 @@
 package Strings;
 
+// LeetCode #443: String Compression (Medium)
 public class Compression {
     public static void compress() {
         String str = "aaabcccdd";

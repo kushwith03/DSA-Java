@@ -3,6 +3,7 @@ package Arrays;
 import java.util.Arrays;
 import java.util.HashSet;
 
+// LeetCode #128: Longest Consecutive Sequence (Medium)
 public class LongestConsecutiveSequence {
     public static void bruteForce() {
         int[] array = {102, 4, 100, 1, 101, 3, 2, 1, 1};

@@ -3,6 +3,7 @@ package BinaryTrees;
 import java.util.ArrayList;
 import java.util.List;
 
+// LeetCode #1382: Balance a Binary Search Tree (Medium)
 public class BalanceBST {
     public static TreeUtils.TreeNode balanceBST(TreeUtils.TreeNode root) {
         List<Integer> sortedList = new ArrayList<>();

@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #1283: Find the Smallest Divisor Given a Threshold (Medium)
 public class SmallestDivisor {
     public static void smallestDivisor() {
         int[] nums = {1, 2, 5, 9};

@@ -1,5 +1,6 @@
 package LinkedList;
 
+// LeetCode #141: Linked List Cycle (Easy)
 public class DetectCycle {
     public static void check(LinkedListUtils.Node head) {
         if (head == null || head.next == null) {

@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #153: Find Minimum in Rotated Sorted Array (Medium)
 public class RotatedArrayMin {
     public static void findMin() {
         int[] nums = {6, 7, 8, 1, 2, 3, 4, 5};

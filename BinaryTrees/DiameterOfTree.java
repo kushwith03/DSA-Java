@@ -1,5 +1,6 @@
 package BinaryTrees;
 
+// LeetCode #543: Diameter of Binary Tree (Easy)
 public class DiameterOfTree {
     public static int calcDiameter(TreeUtils.TreeNode root) {
         if (root == null) {

@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// Computes the integer Nth root of a number using binary search.
 public class NthRoot {
     public static void find() {
         int n = 125;

@@ -2,6 +2,7 @@ package Recursion;
 
 import Arrays.ArraysUtils;
 
+// Implements Bubble Sort recursively.
 public class BubbleSort {
     public static void bubbleSortRecursive(int[] array, int i) {
         if (i == array.length - 1) {

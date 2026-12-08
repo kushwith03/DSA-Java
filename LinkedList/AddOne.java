@@ -1,5 +1,6 @@
 package LinkedList;
 
+// Adds 1 to a number represented as a singly linked list using recursion.
 public class AddOne {
     public static LinkedListUtils.Node addOne(LinkedListUtils.Node head) {
         head = LinkedListUtils.reverse(head);

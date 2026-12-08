@@ -2,6 +2,7 @@ package Backtracking;
 
 import Arrays.ArraysUtils;
 
+// Demonstrates backtracking by populating an array recursively and decrementing values on unwind.
 public class ChangeArray {
     public static void updateAndBacktrack(int[] array, int i) {
         if (i == array.length) {

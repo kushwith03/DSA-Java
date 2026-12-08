@@ -1,5 +1,6 @@
 package Backtracking;
 
+// LeetCode #36: Valid Sudoku (Medium)
 public class ValidSudoku {
     public static boolean isValidSudoku(char[][] board) {
         for (int i = 0; i < board.length; i++) {

@@ -2,6 +2,7 @@ package Arrays;
 
 import java.util.ArrayList;
 
+// Finds all leader elements in an array that are greater than every element to their right.
 public class Leaders {
     public static void bruteForce() {
         int[] array = {10, 22, 12, 3, 0, 6};

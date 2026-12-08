@@ -1,5 +1,6 @@
 package BinaryTrees;
 
+// LeetCode #222: Count Complete Tree Nodes (Medium)
 public class CountNodes {
     public static int countOfNodes(TreeUtils.TreeNode root) {
         if (root == null) {

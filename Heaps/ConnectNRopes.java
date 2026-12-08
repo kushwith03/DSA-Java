@@ -2,6 +2,7 @@ package Heaps;
 
 import java.util.PriorityQueue;
 
+// Finds the minimum cost to connect N ropes using a min-heap (PriorityQueue).
 public class ConnectNRopes {
     public static int connectSticks(int[] sticks) {
         int totalCost = 0;

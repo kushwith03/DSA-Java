@@ -3,6 +3,7 @@ package Queue;
 import java.util.LinkedList;
 import java.util.Queue;
 
+// LeetCode #225: Implement Stack using Queues (Easy)
 public class StackUsingTwoQueue {
     public class MyStack {
         static Queue<Integer> q1 = new LinkedList<>();

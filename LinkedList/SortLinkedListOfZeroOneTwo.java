@@ -1,5 +1,6 @@
 package LinkedList;
 
+// Sorts a linked list containing only 0s, 1s, and 2s.
 public class SortLinkedListOfZeroOneTwo {
     public static LinkedListUtils.Node sort(LinkedListUtils.Node head) {
         if (head == null || head.next == null) {

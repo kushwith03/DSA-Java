@@ -3,6 +3,7 @@ package Arrays;
 import java.util.Arrays;
 import java.util.HashMap;
 
+// LeetCode #1: Two Sum (Easy)
 public class TwoSum {
     public static void bruteForce() {
         int[] nums = {1, 4, 2, 6, 8};

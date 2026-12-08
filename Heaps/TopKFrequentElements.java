@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.PriorityQueue;
 
+// LeetCode #347: Top K Frequent Elements (Medium)
 public class TopKFrequentElements {
     public static class Element implements Comparable<Element> {
         int val;

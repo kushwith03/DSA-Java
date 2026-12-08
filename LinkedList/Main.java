@@ -1,5 +1,6 @@
 package LinkedList;
 
+// Driver entry point for running and testing singly linked list implementations.
 public class Main {
     public static void main(String[] args) {
         LinkedListUtils.addLast(1);

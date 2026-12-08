@@ -1,5 +1,6 @@
 package Arrays;
 
+// LeetCode #268: Missing Number (Easy)
 public class MissingNumber {
     public static void  value() {
         int[] nums={0,1,2,3,4,6,7};

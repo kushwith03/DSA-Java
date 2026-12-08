@@ -2,6 +2,7 @@ package BinarySearch;
 
 import java.util.Arrays;
 
+// LeetCode #1552: Magnetic Force Between Two Balls (Medium)
 public class AggressiveCows {
     public static void maxDistance() {
         int[] position = {1, 2, 3, 4, 7};

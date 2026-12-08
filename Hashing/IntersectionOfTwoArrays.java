@@ -2,6 +2,7 @@ package Hashing;
 
 import java.util.HashSet;
 
+// LeetCode #349: Intersection of Two Arrays (Easy)
 public class IntersectionOfTwoArrays {
     public int[] intersection(int[] nums1, int[] nums2) {
         if (nums1.length == 0 || nums2.length == 0) {

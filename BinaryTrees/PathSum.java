@@ -1,5 +1,6 @@
 package BinaryTrees;
 
+// LeetCode #112: Path Sum (Easy)
 public class PathSum {
     public static boolean hasPathSum(TreeUtils.TreeNode root, int targetSum) {
         if (root == null) {

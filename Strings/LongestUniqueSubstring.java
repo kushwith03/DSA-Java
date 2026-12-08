@@ -1,5 +1,6 @@
 package Strings;
 
+// LeetCode #3: Longest Substring Without Repeating Characters (Medium)
 public class LongestUniqueSubstring {
     public static int lengthOfLongestSubstring(String s) {
         if (s.length() == 0) {

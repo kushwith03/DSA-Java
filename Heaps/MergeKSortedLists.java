@@ -2,6 +2,7 @@ package Heaps;
 
 import java.util.PriorityQueue;
 
+// LeetCode #23: Merge k Sorted Lists (Hard)
 public class MergeKSortedLists {
     public static class ListNode {
         int val;

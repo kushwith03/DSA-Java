@@ -2,6 +2,7 @@ package Stack;
 
 import java.util.Stack;
 
+// LeetCode #20: Valid Parentheses (Easy)
 public class ValidParentheses {
     public static boolean isValid(String s) {
         

@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #34: Find First and Last Position of Element in Sorted Array (Medium)
 public class FirstAndLastPosition {
     public static int[] searchRange(int[] nums, int target) {
         int low = 0;

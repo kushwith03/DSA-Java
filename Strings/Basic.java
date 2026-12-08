@@ -2,6 +2,7 @@ package Strings;
 
 import java.util.Scanner;
 
+// Demonstrates basic Java String iteration and character printing.
 public class Basic {
     public static void printLetters(String str) {
         for (int i = 0; i < str.length(); i++) {

@@ -1,5 +1,6 @@
 package Arrays;
 
+// LeetCode #204: Count Primes (Medium)
 public class CountPrimes {
     public static boolean isPrime(int number) {
         if (number <= 1) return false;

@@ -3,6 +3,7 @@ package BinaryTrees;
 import java.util.LinkedList;
 import java.util.Queue;
 
+// LeetCode #993: Cousins in Binary Tree (Easy)
 public class IsCousins {
     public static boolean check(TreeUtils.TreeNode root, int x, int y) {
         if (root == null) {

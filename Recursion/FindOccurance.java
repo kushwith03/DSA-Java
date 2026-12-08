@@ -1,6 +1,7 @@
 package Recursion;
 
 
+// Finds the first and last occurrence of a key in an array recursively.
 public class FindOccurance {
     public static int firstOccurrence(int[] array, int target, int i) {
         if (i == array.length) {

@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #69: Sqrt(x) (Easy)
 public class SquareRoot {
     public static void find() {
         int n = 27;

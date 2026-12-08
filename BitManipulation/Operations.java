@@ -1,5 +1,6 @@
 package BitManipulation;
 
+// Implements fundamental bitwise operations (get, set, clear, update, and toggle the i-th bit).
 public class Operations {
     public static int getIthBit(int n, int i) {
         if ((n & (1 << i)) == 0) {

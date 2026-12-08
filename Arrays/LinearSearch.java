@@ -1,4 +1,5 @@
 package Arrays;
+// Performs linear search to find the index of a target element in an array.
 public class LinearSearch {
     public static void search() {
         int[] array={1,2,3,4,5,6};

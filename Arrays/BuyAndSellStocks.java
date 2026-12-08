@@ -1,5 +1,6 @@
 package Arrays;
 
+// LeetCode #121: Best Time to Buy and Sell Stock (Easy)
 public class BuyAndSellStocks {
     public static void calculate() {
         int[] array={7,1,5,3,6,4};

@@ -3,6 +3,7 @@ package BinaryTrees;
 import java.util.LinkedList;
 import java.util.Queue;
 
+// LeetCode #114: Flatten Binary Tree to Linked List (Medium)
 public class FlattenToLinkedList {
     public void preOrder(TreeUtils.TreeNode root, Queue<TreeUtils.TreeNode> queue) {
         if (root == null) {

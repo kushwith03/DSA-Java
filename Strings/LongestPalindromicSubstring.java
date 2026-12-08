@@ -1,5 +1,6 @@
 package Strings;
 
+// LeetCode #5: Longest Palindromic Substring (Medium)
 public class LongestPalindromicSubstring {
     public static String longestPalindrome(String s) {
         //brute force

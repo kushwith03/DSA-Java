@@ -3,6 +3,7 @@ package Backtracking;
 import java.util.ArrayList;
 import java.util.List;
 
+// LeetCode #51: N-Queens (Hard)
 public class NQueens_I {
     public static List<List<String>> nQueens(List<List<String>> list, char[][] board, int row) {
         if (row == board.length) {

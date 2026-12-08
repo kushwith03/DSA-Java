@@ -1,5 +1,6 @@
 package LinkedList;
 
+// LeetCode #125: Valid Palindrome (Easy)
 public class CheckPalindrome {
     public static void check(LinkedListUtils.Node head) {
         if (head == null || head.next == null) {

@@ -1,5 +1,6 @@
 package Recursion;
 
+// Computes the sum of the first N natural numbers recursively.
 public class SumOfNNumbers {
     public static int sum(int n) {
         if (n == 1) {

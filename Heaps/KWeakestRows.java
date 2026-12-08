@@ -2,6 +2,7 @@ package Heaps;
 
 import java.util.PriorityQueue;
 
+// LeetCode #1337: The K Weakest Rows in a Matrix (Easy)
 public class KWeakestRows {
     public static class Row implements Comparable<Row> {
         int idx;

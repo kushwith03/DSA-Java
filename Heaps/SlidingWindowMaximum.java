@@ -2,6 +2,7 @@ package Heaps;
 
 import java.util.PriorityQueue;
 
+// LeetCode #239: Sliding Window Maximum (Hard)
 public class SlidingWindowMaximum {
     public static class Element implements Comparable<Element> {
         int idx;

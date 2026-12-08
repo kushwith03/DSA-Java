@@ -1,5 +1,6 @@
 package DoublyLinkedList;
 
+// Deletes all nodes matching a given key from a doubly linked list.
 public class DeleteAllOccurrences {
     public static DoublyLinkedListUtils.Node delete(DoublyLinkedListUtils.Node head, int key) {
         if (head == null) {

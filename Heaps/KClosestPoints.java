@@ -2,6 +2,7 @@ package Heaps;
 
 import java.util.PriorityQueue;
 
+// LeetCode #973: K Closest Points to Origin (Medium)
 public class KClosestPoints {
     class Point implements Comparable<Point> {
         int x;

@@ -1,5 +1,6 @@
 package BitManipulation;
 
+// LeetCode #231: Power of Two (Easy)
 public class PowerOf2 {
     public static void check() {
         int n = 14;

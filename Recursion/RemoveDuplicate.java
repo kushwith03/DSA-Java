@@ -1,5 +1,6 @@
 package Recursion;
 
+// Removes duplicate characters from a string recursively.
 public class RemoveDuplicate {
     public static StringBuilder remove(String str, StringBuilder ans, int i, int[] map) {
         if (i == str.length()) {

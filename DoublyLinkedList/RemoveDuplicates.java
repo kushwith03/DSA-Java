@@ -1,5 +1,6 @@
 package DoublyLinkedList;
 
+// Removes duplicate values from a sorted doubly linked list in place.
 public class RemoveDuplicates {
     public static void remove(DoublyLinkedListUtils.Node head) {
         DoublyLinkedListUtils.Node temp = head;

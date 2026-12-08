@@ -1,5 +1,6 @@
 package BinaryTrees;
 
+// LeetCode #98: Validate Binary Search Tree (Medium)
 public class ValidBST {
     public static boolean check(TreeUtils.TreeNode root) {
         if (root == null) {

@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.LinkedList;
 import java.util.Queue;
 
+// Prints the top view of a binary tree using level-order traversal and horizontal distance tracking.
 public class TopView {
 
     public static class myInfo {

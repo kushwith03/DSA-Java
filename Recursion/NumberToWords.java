@@ -1,5 +1,6 @@
 package Recursion;
 
+// Converts a positive integer into its English word representation recursively.
 public class NumberToWords {
     public static void printInWords(int n, String[] words) {
         if (n == 0) {

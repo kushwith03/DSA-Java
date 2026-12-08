@@ -1,5 +1,6 @@
 package Arrays;
 
+// Prints all contiguous subarrays of a given integer array.
 public class SubArray {
     public static void printSubArray(){
         int[] array={1,2,3,4,5,6};

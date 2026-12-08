@@ -1,5 +1,6 @@
 package BinarySearch;
 
+// LeetCode #35: Search Insert Position (Easy)
 public class SearchInsertPosition {
     public static int searchInsertPosition(int[] nums, int target) {
         int low = 0;

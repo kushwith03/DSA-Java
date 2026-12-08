@@ -1,5 +1,6 @@
 package Strings;
 
+// LeetCode #242: Valid Anagram (Easy)
 public class Anagram {
     public static void check() {
         String str1 = "race";

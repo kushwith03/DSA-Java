@@ -1,5 +1,6 @@
 package BitManipulation;
 
+// Computes the XOR of all integers in a given range [L, R] in O(1) time.
 public class XorOfRange {
     public static void findInRange() {
         int a = 4;

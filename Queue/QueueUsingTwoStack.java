@@ -2,6 +2,7 @@ package Queue;
 
 import java.util.Stack;
 
+// LeetCode #232: Implement Queue using Stacks (Easy)
 public class QueueUsingTwoStack {
     public static class MyQueue {
         static Stack<Integer> s1 = new Stack<>();

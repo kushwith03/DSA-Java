@@ -1,5 +1,6 @@
 package LinkedList;
 
+// Sorts a singly linked list in O(n log n) time using Merge Sort.
 public class MergeSort {
     public static LinkedListUtils.Node mergeSort(LinkedListUtils.Node head) {
         if (head == null || head.next == null) {

@@ -1,5 +1,6 @@
 package Recursion;
 
+// Generates all binary strings of length N without consecutive 1s using recursion.
 public class BinaryString {
     public static void find(String str, int n, int i, char last) {
         if (i == n) {

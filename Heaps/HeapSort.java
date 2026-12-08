@@ -1,5 +1,6 @@
 package Heaps;
 
+// Implements in-place Heap Sort using max-heapify.
 public class HeapSort {
     private void heapify(int[] arr, int i, int size) {
         int left = 2 * i + 1;

@@ -1,4 +1,5 @@
 package Arrays;
+// Finds the largest element in an integer array.
 public class Largest {
     public static void findLargest() {
         int[] array={1,2,3,4,5,6};

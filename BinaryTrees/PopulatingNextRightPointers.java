@@ -5,6 +5,7 @@ import BinaryTrees.NodeWithNext.Node;
 import java.util.LinkedList;
 import java.util.Queue;
 
+// LeetCode #116: Populating Next Right Pointers in Each Node (Medium)
 public class PopulatingNextRightPointers {
     public static void optimal(Node root) {
         if (root == null) {

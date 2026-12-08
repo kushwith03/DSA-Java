@@ -2,6 +2,7 @@ package Arrays;
 
 import java.util.HashMap;
 
+// Finds the length of the longest subarray whose elements sum to K using brute-force, prefix-sum, and two-pointer approaches.
 public class LongestSubarrayWithSumK {
     public static void bruteForce() {
         int[] array={1,2,3,4,5,6};

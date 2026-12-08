@@ -1,5 +1,6 @@
 package Strings;
 
+// LeetCode #125: Valid Palindrome (Easy)
 public class CheckPalindrome {
     public static void check() {
         String str = "racecar";

@@ -2,6 +2,7 @@ package Strings;
 
 import java.util.Arrays;
 
+// LeetCode #344: Reverse String (Easy)
 public class ReverseString {
     public static void reverse() {
         char[] s = {'h', 'e', 'l', 'l', 'o'};

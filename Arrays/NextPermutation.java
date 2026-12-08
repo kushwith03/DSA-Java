@@ -1,5 +1,6 @@
 package Arrays;
 
+// LeetCode #31: Next Permutation (Medium)
 public class NextPermutation {
     public static void find() {
         int[] nums = {2, 1, 5, 4, 3, 0, 0};

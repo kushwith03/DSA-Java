@@ -1,5 +1,6 @@
 package Arrays;
 
+// LeetCode #42: Trapping Rain Water (Hard)
 public class TrappedRainWater {
     public static void calculate() {
         int[] height = {4, 2, 0, 6, 3, 2, 5};

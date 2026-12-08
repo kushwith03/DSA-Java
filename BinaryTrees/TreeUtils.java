@@ -3,6 +3,7 @@ package BinaryTrees;
 import java.util.LinkedList;
 import java.util.Queue;
 
+// Provides TreeNode definition and helpers to build and traverse binary trees (preorder, inorder, postorder, level-order).
 public class TreeUtils {
     public static class TreeNode {
         int data;

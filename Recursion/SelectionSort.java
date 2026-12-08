@@ -2,6 +2,7 @@ package Recursion;
 
 import Arrays.ArraysUtils;
 
+// Implements Selection Sort recursively.
 public class SelectionSort {
     public static void selectionSortRecursive(int[] array, int i) {
         if (i == array.length - 1) {
