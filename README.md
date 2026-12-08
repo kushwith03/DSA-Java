@@ -1,7 +1,7 @@
 # 📚 DSA-Java
 
 Welcome to my **Java Data Structures & Algorithms (DSA)** repository!  
-This is a curated collection of **193 Java implementations** across 14 core topics, built while preparing for **Software Engineering interviews** and strengthening algorithmic problem-solving.
+This is a curated collection of **217 Java implementations** across 17 core topics, built while preparing for **Software Engineering interviews** and strengthening algorithmic problem-solving.
 
 ---
 
@@ -21,13 +21,15 @@ All solutions are written in a clean, readable format and organized by topic lik
 
 | Topic | Files | Topic | Files |
 |---|---|---|---|
-| 📁 `Arrays/` | 32 | 📁 `BitManipulation/` | 11 |
-| 📁 `BinaryTrees/` | 30 | 📁 `Heaps/` | 9 |
-| 📁 `BinarySearch/` | 22 | 📁 `Stack/` | 9 |
-| 📁 `Recursion/` | 18 | 📁 `Hashing/` | 7 |
-| 📁 `LinkedList/` | 15 | 📁 `Queue/` | 6 |
-| 📁 `Backtracking/` | 13 | 📁 `DoublyLinkedList/` | 5 |
-| 📁 `Strings/` | 12 | 📁 `DivideAndConquer/` | 4 |
+| 📁 `Arrays/` | 34 | 📁 `BitManipulation/` | 12 |
+| 📁 `BinaryTrees/` | 31 | 📁 `Heaps/` | 9 |
+| 📁 `BinarySearch/` | 24 | 📁 `Stack/` | 9 |
+| 📁 `Recursion/` | 18 | 📁 `DynamicProgramming/` | 8 |
+| 📁 `LinkedList/` | 15 | 📁 `Graphs/` | 7 |
+| 📁 `Backtracking/` | 13 | 📁 `Hashing/` | 7 |
+| 📁 `Strings/` | 12 | 📁 `Queue/` | 6 |
+| 📁 `DoublyLinkedList/` | 5 | 📁 `DivideAndConquer/` | 4 |
+| 📁 `Greedy/` | 3 | | |
 
 Each file is:
 - ✅ Neatly named after the problem
@@ -65,8 +67,8 @@ Each file is:
 
 ## 📈 Current Progress
 
-- ✅ **277+ LeetCode problems solved** (**193 Java solutions** in this repo)
-- 🧠 Focus: Arrays, Binary Trees, Binary Search, Recursion, Linked Lists, Backtracking, Strings
+- ✅ **277+ LeetCode problems solved** (**217 Java solutions** in this repo)
+- 🧠 Focus: Arrays, Graphs, Dynamic Programming, Binary Trees, Binary Search, Greedy, Backtracking, Strings
 - 📅 Maintained as a structured reference for interview revision & practice
 
 ---
