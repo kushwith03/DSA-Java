@@ -1,7 +1,7 @@
 # 📚 DSA-Java
 
 Welcome to my **Java Data Structures & Algorithms (DSA)** repository!  
-This is a curated collection of **318 Java implementations** across 18 core topics, built while preparing for **Software Engineering interviews** and strengthening algorithmic problem-solving.
+This is a curated collection of **314 Java implementations** across 18 core topics, built while preparing for **Software Engineering interviews** and strengthening algorithmic problem-solving.
 
 ---
 
@@ -23,13 +23,14 @@ All solutions are written in a clean, readable format and organized by topic lik
 |---|---|---|---|
 | 📁 `Arrays/` | 75 | 📁 `DynamicProgramming/` | 12 |
 | 📁 `BinaryTrees/` | 37 | 📁 `Stack/` | 11 |
-| 📁 `BinarySearch/` | 26 | 📁 `Heaps/` | 9 |
+| 📁 `BinarySearch/` | 25 | 📁 `Heaps/` | 9 |
 | 📁 `Strings/` | 23 | 📁 `Graphs/` | 8 |
-| 📁 `LinkedList/` | 21 | 📁 `Greedy/` | 7 |
+| 📁 `LinkedList/` | 19 | 📁 `Greedy/` | 8 |
 | 📁 `Math/` | 19 | 📁 `Hashing/` | 7 |
 | 📁 `Recursion/` | 18 | 📁 `Queue/` | 6 |
-| 📁 `BitManipulation/` | 17 | 📁 `DoublyLinkedList/` | 5 |
+| 📁 `BitManipulation/` | 16 | 📁 `DoublyLinkedList/` | 5 |
 | 📁 `Backtracking/` | 13 | 📁 `DivideAndConquer/` | 4 |
+| 📁 `DynamicProgramming/` | 12 | 📁 `Stack/` | 10 |
 
 Each file is:
 - ✅ Neatly named after the problem
@@ -67,7 +68,7 @@ Each file is:
 
 ## 📈 Current Progress
 
-- ✅ **277+ LeetCode problems solved** (**318 Java solutions** across 18 topics in this repo)
+- ✅ **277+ LeetCode problems solved** (**314 Java solutions** across 18 topics in this repo)
 - 🧠 Focus: Arrays, Graphs, Dynamic Programming, Binary Trees, Binary Search, Greedy, Backtracking, Strings
 - 📅 Maintained as a structured reference for interview revision & practice
 

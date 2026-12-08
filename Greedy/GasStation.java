@@ -1,4 +1,4 @@
-package BinarySearch;
+package Greedy;
 
 // LeetCode #134: Gas Station (Medium)
 public class GasStation {
